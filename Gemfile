@@ -4,11 +4,11 @@ ruby "4.0.10"
 
 gem "cgi"
 gem "csv"
-gem "json", "~> 3.1"
-gem "rack", "~> 3.2", ">= 3.2.8"
+gem "json", "~> 3.2"
+gem "rack", "~> 3.2", ">= 3.2.9"
 gem "puma", "~> 8.1"
 gem "google-cloud-bigquery", "~> 1.64"
-gem "google-cloud-storage", "~> 1.62"
+gem "google-cloud-storage", "~> 1.63"
 
 group :test do
   gem "minitest", "~> 6.1"
