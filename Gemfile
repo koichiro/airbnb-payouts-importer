@@ -4,9 +4,9 @@ ruby "4.0.10"
 
 gem "cgi"
 gem "csv"
-gem "json", "~> 3.2"
+gem "json", "~> 3.3"
 gem "rack", "~> 3.2", ">= 3.2.9"
-gem "puma", "~> 8.1"
+gem "puma", "~> 8.2"
 gem "google-cloud-bigquery", "~> 1.64"
 gem "google-cloud-storage", "~> 1.63"
 
