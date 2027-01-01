@@ -15,5 +15,5 @@ group :test do
   gem "minitest-mock", "~> 5.27"
   gem "rack-test", "~> 2.3"
   gem "rake", "~> 13.4"
-  gem "simplecov", "~> 1.3"
+  gem "simplecov", "~> 1.4"
 end
